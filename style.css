@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background: black;
+    height: 100vh;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+}
+
+/* текст */
+.title {
+    color: #ff4d6d;
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 20px #ff4d6d;
+}
+
+/* сердце */
+.heart {
+    width: 75vw;
+    max-width: 420px;
+}
+
+/* анимация сердца */
+#heartPath {
+    fill: #ff2a55;
+    filter: drop-shadow(0 0 25px #ff2a55);
+
+    animation: beat 1.3s ease-in-out infinite;
+}
+
+@keyframes beat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+
+/* 🔥 ВАЖНО: на весь экран */
+#rain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+}
